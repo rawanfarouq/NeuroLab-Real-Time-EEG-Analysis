@@ -1,0 +1,25 @@
+# Local environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env
+.env.*
+# Private EEG recordings and generated training data
+recordings/
+*.edf
+*.bdf
+*.csv
+*.npz
+*.pt
+*.pth
+# Explicitly retain the small prototype inference artifacts
+!trained_model/model.pt
+!trained_model/norm_stats.npz
+# OS / packaging
+.DS_Store
+Thumbs.db
+*.zip

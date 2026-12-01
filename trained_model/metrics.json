@@ -1,0 +1,47 @@
+{
+  "eval_mode": "loso",
+  "n_subjects": 4,
+  "subjects": [
+    "sub01",
+    "sub01s1",
+    "sub02",
+    "sub03"
+  ],
+  "classes": [
+    "baseline",
+    "blink",
+    "head_movement",
+    "jaw_clench",
+    "eyebrow_movement",
+    "eye_movement"
+  ],
+  "eval_result": {
+    "mode": "loso",
+    "mean_accuracy": 0.8382143858384397,
+    "std_accuracy": 0.2505507050029591,
+    "mean_f1_macro": 0.8145133571869043,
+    "std_f1_macro": 0.29078170141933085,
+    "per_subject": {
+      "sub01": {
+        "accuracy": 0.9655172413793104,
+        "f1_macro": 0.9643982816740292,
+        "n_test": 290
+      },
+      "sub01s1": {
+        "accuracy": 1.0,
+        "f1_macro": 1.0,
+        "n_test": 182
+      },
+      "sub02": {
+        "accuracy": 0.9825783972125436,
+        "f1_macro": 0.982318379814698,
+        "n_test": 287
+      },
+      "sub03": {
+        "accuracy": 0.40476190476190477,
+        "f1_macro": 0.31133676725889,
+        "n_test": 378
+      }
+    }
+  }
+}
